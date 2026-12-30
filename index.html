@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HerBiz – Empowering Women Entrepreneurs</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><div class="wrap bar"><a class="logo" href="#home"><i>H</i>HerBiz</a>
+<button id="menu" aria-label="Menu">☰</button>
+<nav><a href="#home">Home</a><a href="#marketplace">Marketplace</a><a href="#resources">Resources</a><a href="#community">Community</a><a href="#about">About</a><a href="#login" id="loginLink">Login</a></nav>
+<button class="btn ghost" id="cartBtn">Cart (0)</button><a class="btn" href="#register">Start Your Business</a></div></header>
+<main id="app"></main>
+<footer><div class="wrap cols"><div><a class="logo" href="#home"><i>H</i>HerBiz</a><p>Her business. Her dreams. Her growth. A digital home for women-led small businesses.</p></div>
+<div><h4>Explore</h4><a href="#marketplace">Marketplace</a><a href="#resources">Resources</a><a href="#community">Community</a></div>
+<div><h4>Sellers</h4><a href="#register">Start your business</a><a href="#assistant">AI Business Assistant</a><a href="#dashboard">Dashboard</a></div>
+<div><h4>HerBiz</h4><a href="#about">About us</a><a href="#login">Login</a><a href="#assistant">Help and FAQs</a></div></div></footer>
+<dialog id="modal"></dialog>
+<button id="chatBtn" aria-label="Open chat">💬</button>
+<section id="chat" hidden><h3>HerBiz Assistant <button aria-label="Close chat">×</button></h3><div id="log" aria-live="polite"></div>
+<form><input maxlength="500" placeholder="Ask about products or selling" aria-label="Message" required><button class="btn">Send</button></form></section>
+<script type="module" src="app.js"></script></body></html>
